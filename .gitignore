@@ -1,0 +1,25 @@
+# Ambiente virtual
+insta_extractor/
+
+# Variáveis de ambiente
+.env
+
+# Resultados gerados
+resultado.json
+*.json
+
+# Arquivos temporários de áudio/vídeo
+*.mp3
+*.mp4
+*.webm
+*.m4a
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
